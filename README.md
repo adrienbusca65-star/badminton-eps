@@ -10,6 +10,10 @@ téléphone ou la tablette. Sur Android, installez-la depuis le menu de Chrome.
 Sur iPhone ou iPad, ouvrez le site dans Safari et choisissez **Partager →
 Ajouter à l’écran d’accueil**.
 
+Si Pages n’est pas encore activé pour le dépôt, son propriétaire doit ouvrir
+**Settings → Pages**, choisir **GitHub Actions** comme source de publication,
+puis lancer le workflow **Deploy to GitHub Pages** depuis l’onglet Actions.
+
 Lors de la première visite, une connexion Internet est nécessaire pour mettre
 en cache l’application. Les données restent dans le stockage local du
 navigateur et ne sont pas synchronisées entre appareils. Exportez régulièrement
