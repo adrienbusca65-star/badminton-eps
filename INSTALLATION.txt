@@ -1,0 +1,12 @@
+Badminton EPS — installation
+
+1. Open the published HTTPS address while connected to the Internet.
+2. Android: open the browser menu in Chrome and choose "Install app" or
+   "Add to Home screen".
+3. iPhone/iPad: open the address in Safari, tap Share, then "Add to Home Screen".
+4. Launch the app from its new home-screen icon. The application shell and icons
+   are cached on first visit, so the main app can then open offline.
+
+The PDF roster reader needs an Internet connection to download its PDF library.
+Application data is stored in the browser on this device. Use the JSON backup
+feature before changing device or browser.
